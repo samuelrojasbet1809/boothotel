@@ -1,0 +1,9 @@
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=1600') center/cover;
+  min-height: 60vh;
+}
+.btn-brand { background-color: #c5a059; border-color: #c5a059; color: white; }
+.btn-brand:hover { background-color: #a38245; color: white; }
+.text-brand { color: #c5a059; }
+.card { transition: transform 0.3s; }
+.card:hover { transform: translateY(-5px); }
